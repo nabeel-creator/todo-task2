@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, rgb(68, 100, 170), #2a9259);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        p {
+            color: rgb(68, 100, 170);
+        }
+
+        .login-container {
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            padding: 20px 40px 20px 20px;
+            text-align: center;
+            color: white;
+            width: 450px;
+            margin: 160px;
+        }
+
+        .login-container h2 {
+            margin: 0 0 20px;
+            color: #cccccc;
+        }
+
+        #username {
+            width: 74%;
+            padding: 16px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .login-container label {
+            display: block;
+            text-align: left;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .login-container .options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .login-container .options label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .login-container button {
+            width: 50%;
+            padding: 10px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+
+        .login-container button:hover {
+            background-color: #333;
+        }
+
+        .login-container .register {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .login-container .register a {
+            color: lightblue;
+            text-decoration: none;
+        }
+
+        .login-container .register a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            position: absolute;
+            top: 20px;
+            width: 100%;
+            text-align: center;
+            color: white;
+            font-size: 24px;
+        }
+
+        #forget {
+            color: rgb(68, 100, 170);
+        }
+
+        #register {
+            color: rgb(68, 100, 170);
+        }
+
+        .sidbar {
+            position: absolute;
+            right: 20px;
+            top: 10px;
+            width: 300px;
+            height: 500px;
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            padding: 20px 40px 20px 20px;
+            text-align: center;
+            color: white;
+            margin: 70px;
+            overflow-y: scroll;
+        }
+
+        .push {
+            margin-top: 20px;
+            border: 1px solid black;
+            width: 100%;
+            height: auto;
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            overflow-y: auto;
+            font-size: small;
+            border-radius: 7px;
+            padding: 10px;
+        }
+        .push button {
+                background-color: rgb(40, 157, 102);
+                color: white;
+                border: none;
+                padding: 5px;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+        .sidbar::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        .sidbar::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+
+        .sidbar::-webkit-scrollbar-thumb {
+            background: #000;
+        }
+
+        .sidbar::-webkit-scrollbar-thumb:hover {
+            background: #555;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Todo maker by Nabeel</h1>
+    <div class="login-container">
+        <h2>Make Tasks Listed</h2>
+        <p>welcome to my todoist, Hey! be productive</p>
+        <input type="text"  id="username" placeholder="Enter task" required>
+
+
+        <div class="options">
+            <label><input type="checkbox"> Remember </label>
+            <a href="" id="forget">clear tasks</a>
+        </div>
+        <button id="add">Add</button>
+
+    </div>
+    <div class="sidbar">
+        listed tasks
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
